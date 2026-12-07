@@ -9,7 +9,7 @@ Notebooks, projects and notes from courses in data science, machine learning and
 | [`IBM_AI_engineering/`](IBM_AI_engineering/) | IBM AI Engineering (Coursera) | 109 | Keras, PyTorch, transformers, LLM pre-training and fine-tuning, RAG with LangChain |
 | [`FK7068_ML_phys/`](FK7068_ML_phys/) | FK7068 Machine Learning for Physics (Stockholm University) | 40 | Exercises, lecture material, Higgs-boson detection project, radio-frequency-interference (CASA) project |
 | [`IC_MML/`](IC_MML/) | Mathematics for Machine Learning (Imperial College London, Coursera) | 17 | Linear algebra, multivariate calculus, PCA |
-| [`SUNY_time_series/`](SUNY_time_series/) | Practical Time Series Analysis (SUNY, Coursera) | 21 | Stationarity, AR/MA/ARMA models, forecasting |
+| [`SUNY_time_series/`](SUNY_time_series/) | Practical Time Series Analysis (SUNY, Coursera) | 21 | Stationarity, ACF/PACF, AR, MA, ARMA, ARIMA and SARIMA models, forecasting |
 | [`notes/`](notes/) | | | My notes on machine learning, time series and maths for ML (PDF) |
 | [`info_sheets/`](info_sheets/) | | | Summary sheets and cheat sheets (Python, SQL, Plotly) |
 
