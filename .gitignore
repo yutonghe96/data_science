@@ -1,3 +1,57 @@
+# --- Editor / OS / Python junk ---
 .ipynb_checkpoints/
 .DS_Store
 __pycache__/
+=2.12
+
+# --- Trained models and serialized arrays ---
+*.keras
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# --- Archives ---
+*.zip
+*.gz
+*.tar
+
+# --- Downloadable datasets (image folders, raw MNIST, radio measurement sets) ---
+face_data/
+flower_photos/
+o-vs-r-split/
+**/MNIST/raw/
+**/FashionMNIST/raw/
+*.ms/
+
+# --- Notebook copies with huge embedded outputs ---
+*_with_outputs.ipynb
+
+# --- Broken symlinks left by IBM Skills Network labs (point into /tmp) ---
+IBM_machine_learning/04_unsupervised/boats
+IBM_machine_learning/04_unsupervised/images
+IBM_machine_learning/04_unsupervised/peds
+IBM_machine_learning/04_unsupervised/traffic
+IBM_machine_learning/05_deep_learning/sample_submission.csv
+IBM_machine_learning/05_deep_learning/test.csv
+IBM_machine_learning/05_deep_learning/train.csv
+IBM_machine_learning/05_deep_learning/x.npy
+IBM_machine_learning/05_deep_learning/y.npy
+
+# --- Individual files over 50 MB (kept locally, too big for GitHub) ---
+/FK7068_ML_phys/Project 1 Higgs/HIGGS.csv
+/FK7068_ML_phys/lecture added material/lecture5_material/mnist.pkl
+/FK7068_ML_phys/lecture added material/lecture6_material/SUSY_exercise/data/SUSY.csv
+/IBM_data_science/data/recipes.csv
+/IBM_machine_learning/05_deep_learning/digits.csv
+/IBM_machine_learning/data/Human_Activity_Recognition_Using_Smartphones_Data.csv
+
+# --- Third-party course material (exams, slides, textbooks, papers): local only, repo is public ---
+/FK7068_ML_phys/Exam/
+/FK7068_ML_phys/Lecture Slides/
+/FK7068_ML_phys/Course Information/
+/FK7068_ML_phys/Project 2 CASA/Literature/
+/FK7068_ML_phys/MLbookSol.pdf
+/FK7068_ML_phys/understanding-machine-learning-theory-algorithms.pdf
